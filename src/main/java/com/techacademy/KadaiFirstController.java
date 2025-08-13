@@ -10,8 +10,8 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class KadaiFirstController {
 
-    @GetMapping("/dayofweek/{date}")
-    public String[] dispDayOfWeek(@PathVariable String date) {
+    @GetMapping("/dayoweek/{date}")
+    public String dispDayOfWeek(@PathVariable String date) {
 
         //String[]parts = date.split("//.");
         int year = Integer.parseInt(date.substring(0,4));
@@ -22,9 +22,11 @@ public class KadaiFirstController {
         calendar.set(year,month-1,day);
 
         int dayofweek = calendar.get(Calendar.DAY_OF_WEEK);
-        String[] dispDayOfWeek = {"Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"};
+        String[] weekDay = {"Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"};
 
-        return dispDayOfWeek;
+
+
+        return weekDay[dayofweek - 1];
  }
 
     @GetMapping("/plus/{val1}/{val2}")

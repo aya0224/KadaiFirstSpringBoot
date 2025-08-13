@@ -15,8 +15,8 @@ public class KadaiFirstController {
 
         //String[]parts = date.split("//.");
         int year = Integer.parseInt(date.substring(0,4));
-        int month = Integer.parseInt(date.substring(5,7));
-        int day = Integer.parseInt(date.substring(8,10));
+        int month = Integer.parseInt(date.substring(4,6));
+        int day = Integer.parseInt(date.substring(6,8));
 
         Calendar calendar = Calendar.getInstance();
         calendar.set(year,month-1,day);

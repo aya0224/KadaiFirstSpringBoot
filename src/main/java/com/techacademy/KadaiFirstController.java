@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RestController
 public class KadaiFirstController {
 
-    @GetMapping("/dayoweek/{date}")
+    @GetMapping("/dayofweek/{date}")
     public String dispDayOfWeek(@PathVariable String date) {
 
         //String[]parts = date.split("//.");
